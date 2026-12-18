@@ -5,7 +5,7 @@
 
   -- PYRIGHT
   ---@type table
-  local analysis = { typeCheckingMode = "off", autoSearchPaths = true, useLibraryCodeForTypes = true, diagnosticMode = "openFilesOnly" }
+  local analysis = { typeCheckingMode = "basic", autoSearchPaths = true, useLibraryCodeForTypes = true, diagnosticMode = "openFilesOnly" }
 
   ---@type table
   local python_settings = { python = { analysis = analysis } }
